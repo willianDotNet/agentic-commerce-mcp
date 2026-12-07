@@ -1,0 +1,116 @@
+{
+  "store": "Operações Varejo Atlas",
+  "note": "Dados inteiramente sintéticos para demonstração de governança MCP + CQRS.",
+  "products": [
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-KEY-001",
+      "name": "Teclado Mecânico Atlas K80",
+      "category": "Eletronicos",
+      "description": "Teclado mecânico compacto ABNT2 com switches táteis silenciosos e conexão USB-C.",
+      "price": 399.90,
+      "stockQuantity": 42,
+      "brand": "Atlas Gear",
+      "imageUrl": "https://assets.atlas.local/products/atl-key-001.png"
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-CAM-002",
+      "name": "Webcam Atlas Vision Full HD",
+      "category": "Eletronicos",
+      "description": null,
+      "price": 289.00,
+      "stockQuantity": 18,
+      "brand": "Atlas Gear",
+      "imageUrl": null
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-MOU-003",
+      "name": "Mouse Ergonômico Atlas Vertical",
+      "category": "Eletronicos",
+      "description": "Mouse vertical sem fio com sensor óptico de 4000 DPI para jornadas prolongadas.",
+      "price": 219.90,
+      "stockQuantity": 64,
+      "brand": "Atlas Gear",
+      "imageUrl": "https://assets.atlas.local/products/atl-mou-003.png"
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-MON-004",
+      "name": "Suporte Articulado Duplo Atlas",
+      "category": "Escritorio",
+      "description": null,
+      "price": 349.00,
+      "stockQuantity": 15,
+      "brand": null,
+      "imageUrl": "https://assets.atlas.local/products/atl-mon-004.png"
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-CHR-005",
+      "name": "Cadeira Operacional Atlas Mesh",
+      "category": "Escritorio",
+      "description": "Cadeira ergonômica com encosto respirável e apoio lombar ajustável.",
+      "price": 1190.00,
+      "stockQuantity": 9,
+      "brand": "Atlas Office",
+      "imageUrl": "https://assets.atlas.local/products/atl-chr-005.png"
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-HUB-006",
+      "name": "Hub USB-C 8 Portas Atlas",
+      "category": "Acessorios",
+      "description": "Hub multifuncional com HDMI 4K, Ethernet Gigabit e leitor SD.",
+      "price": null,
+      "stockQuantity": 31,
+      "brand": "Atlas Gear",
+      "imageUrl": null
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-BAG-007",
+      "name": "Mochila Executiva Atlas 16\"",
+      "category": "Acessorios",
+      "description": "Mochila resistente à água com compartimento acolchoado para notebook.",
+      "price": 279.00,
+      "stockQuantity": 27,
+      "brand": "Atlas Travel",
+      "imageUrl": "https://assets.atlas.local/products/atl-bag-007.png"
+    },
+    {
+      "organizationId": "org-atlas",
+      "sku": "ATL-MIC-008",
+      "name": "Microfone Condensador Mesa Atlas",
+      "category": "Eletronicos",
+      "description": null,
+      "price": 329.00,
+      "stockQuantity": 12,
+      "brand": "Atlas Audio",
+      "imageUrl": "https://assets.atlas.local/products/atl-mic-008.png"
+    },
+    {
+      "organizationId": "org-boreal",
+      "sku": "BOR-TEC-101",
+      "name": "Cafeteira Inox Boreal 1.2L",
+      "category": "Casa",
+      "description": "Cafeteira elétrica programável com jarra térmica dupla.",
+      "price": 449.00,
+      "stockQuantity": 20,
+      "brand": "Boreal Casa",
+      "imageUrl": "https://assets.boreal.local/products/bor-tec-101.png"
+    },
+    {
+      "organizationId": "org-boreal",
+      "sku": "BOR-CAD-102",
+      "name": "Luminária de Chão Boreal Nórdica",
+      "category": "Casa",
+      "description": null,
+      "price": 319.00,
+      "stockQuantity": 7,
+      "brand": null,
+      "imageUrl": null
+    }
+  ]
+}

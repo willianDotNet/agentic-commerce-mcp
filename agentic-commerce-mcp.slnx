@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AgenticCommerce.Api/AgenticCommerce.Api.csproj" />
+    <Project Path="src/AgenticCommerce.Application/AgenticCommerce.Application.csproj" />
+    <Project Path="src/AgenticCommerce.Domain/AgenticCommerce.Domain.csproj" />
+    <Project Path="src/AgenticCommerce.Infrastructure/AgenticCommerce.Infrastructure.csproj" />
+    <Project Path="src/AgenticCommerce.McpServer/AgenticCommerce.McpServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgenticCommerce.Tests/AgenticCommerce.Tests.csproj" />
+  </Folder>
+</Solution>
